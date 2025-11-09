@@ -1,0 +1,193 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                    SpendTrack Quick Reference                  ║
+║                  Expense Tracker Mobile App                    ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────┐
+│ 🚀 QUICK START (3 Steps)                                    │
+└─────────────────────────────────────────────────────────────┘
+
+  1️⃣  Setup Firebase (see FIREBASE_SETUP.md)
+      → Create project at https://console.firebase.google.com/
+      → Enable Firestore in "test mode"
+      → Copy config to firebaseConfig.ts
+
+  2️⃣  Install & Run
+      → npm install
+      → npx expo start
+
+  3️⃣  Open on Phone
+      → Download Expo Go app
+      → Scan QR code
+      → App opens instantly!
+
+┌─────────────────────────────────────────────────────────────┐
+│ 📱 FEATURES                                                  │
+└─────────────────────────────────────────────────────────────┘
+
+  ✅ Add Expense       Tap + button, fill form, save
+  ✅ View All          Real-time list with total at top
+  ✅ Edit Expense      Tap any expense to modify
+  ✅ Delete Expense    Edit screen → red Delete button
+  ✅ Categories        7 categories: Food, Transport, etc.
+  ✅ Real-time Sync    Changes appear instantly
+
+┌─────────────────────────────────────────────────────────────┐
+│ 🛠️ TECH STACK                                               │
+└─────────────────────────────────────────────────────────────┘
+
+  Frontend:    React Native + Expo + TypeScript
+  Navigation:  React Navigation (Native Stack)
+  Backend:     Firebase Firestore (NoSQL database)
+  Platform:    iOS & Android (cross-platform)
+
+┌─────────────────────────────────────────────────────────────┐
+│ 📂 KEY FILES                                                 │
+└─────────────────────────────────────────────────────────────┘
+
+  App.tsx                    Main navigation setup
+  firebaseConfig.ts          ⚠️ CONFIGURE THIS FIRST!
+  screens/HomeScreen.tsx     Main list view
+  screens/AddExpenseScreen   Add expense form
+  screens/EditExpenseScreen  Edit/delete form
+  services/expenseService    All Firebase CRUD operations
+
+┌─────────────────────────────────────────────────────────────┐
+│ 🔥 FIREBASE SETUP CHECKLIST                                 │
+└─────────────────────────────────────────────────────────────┘
+
+  □ Create Firebase project
+  □ Add web app to project
+  □ Copy firebaseConfig object
+  □ Enable Firestore Database
+  □ Choose "Start in test mode"
+  □ Select location (closest to you)
+  □ Paste config into firebaseConfig.ts
+  □ Save file
+
+┌─────────────────────────────────────────────────────────────┐
+│ 💻 COMMON COMMANDS                                          │
+└─────────────────────────────────────────────────────────────┘
+
+  npm install              Install dependencies (first time)
+  npx expo start           Start development server
+  npx expo start --tunnel  Use if WiFi issues
+  npm run android          Open Android emulator
+  npm run ios              Open iOS simulator (Mac only)
+  
+  In terminal after starting:
+    Press 'r'  →  Reload app
+    Press 'w'  →  Open in web browser
+    Press '?'  →  Show all commands
+
+┌─────────────────────────────────────────────────────────────┐
+│ 🐛 TROUBLESHOOTING                                          │
+└─────────────────────────────────────────────────────────────┘
+
+  Problem: "Permission denied"
+  Fix:     Firebase Console → Firestore → Rules
+           Ensure: allow read, write: if true;
+
+  Problem: Can't connect on phone
+  Fix:     Same WiFi network
+           Or: npx expo start --tunnel
+
+  Problem: Firebase errors
+  Fix:     Check firebaseConfig.ts has real values
+           Restart: Ctrl+C, then npx expo start
+
+  Problem: Blank screen
+  Fix:     Check terminal for errors
+           Shake phone → Reload
+
+┌─────────────────────────────────────────────────────────────┐
+│ 📖 DOCUMENTATION FILES                                      │
+└─────────────────────────────────────────────────────────────┘
+
+  README.md              Complete project documentation
+  SETUP.md               Quick 5-minute setup guide
+  FIREBASE_SETUP.md      Detailed Firebase instructions
+  TESTING_CHECKLIST.md   Test all features before demo
+  PROJECT_FILES.md       Overview of all files
+  SECURITY_NOTE.md       Security best practices
+
+┌─────────────────────────────────────────────────────────────┐
+│ 🎬 5-MINUTE DEMO SCRIPT                                     │
+└─────────────────────────────────────────────────────────────┘
+
+  1. Show empty state (30s)
+  2. Add 3-4 expenses with different categories (1m)
+  3. Show total updating in real-time (30s)
+  4. Edit an expense (30s)
+  5. Delete an expense (30s)
+  6. Explain tech stack (1m)
+     - React Native + Expo
+     - Firebase Firestore
+     - TypeScript
+  7. Q&A (1m)
+
+┌─────────────────────────────────────────────────────────────┐
+│ ✅ PRE-DEMO CHECKLIST                                       │
+└─────────────────────────────────────────────────────────────┘
+
+  □ Firebase configured and working
+  □ App starts without errors
+  □ Phone fully charged
+  □ Both devices on same WiFi
+  □ Tested add/edit/delete
+  □ Have 2-3 sample expenses ready to add
+  □ Know your total calculation
+  □ Prepared to explain tech stack
+
+┌─────────────────────────────────────────────────────────────┐
+│ 🎯 PROJECT REQUIREMENTS MET                                 │
+└─────────────────────────────────────────────────────────────┘
+
+  ✅ Cross-platform mobile app (React Native)
+  ✅ Full CRUD functionality (Create, Read, Update, Delete)
+  ✅ Real-time database (Firebase Firestore)
+  ✅ Clean, modern UI
+  ✅ Category system
+  ✅ Total calculation
+  ✅ Form validation
+  ✅ Expo Go compatible (instant demo)
+  ✅ TypeScript (type safety)
+  ✅ Well documented
+
+┌─────────────────────────────────────────────────────────────┐
+│ 📊 PROJECT STATS                                            │
+└─────────────────────────────────────────────────────────────┘
+
+  Files:          ~15 code files
+  Lines of Code:  ~800 lines
+  Documentation:  ~2000 lines
+  Screens:        3 (Home, Add, Edit)
+  Services:       5 CRUD functions
+  Categories:     7 expense types
+
+┌─────────────────────────────────────────────────────────────┐
+│ 🔗 HELPFUL LINKS                                            │
+└─────────────────────────────────────────────────────────────┘
+
+  Firebase Console:  https://console.firebase.google.com/
+  Expo Docs:         https://docs.expo.dev/
+  React Native:      https://reactnative.dev/
+  React Navigation:  https://reactnavigation.org/
+
+┌─────────────────────────────────────────────────────────────┐
+│ 💡 TIPS                                                     │
+└─────────────────────────────────────────────────────────────┘
+
+  • Keep Firebase Console open during demo
+  • Show real-time sync by adding expense and watching Firestore
+  • Have backup QR code screenshot ready
+  • Practice demo flow at least once
+  • Explain "no backend server" advantage of Firebase
+  • Mention Expo Go for instant testing
+  • Emphasize real-time sync feature
+
+╔═══════════════════════════════════════════════════════════════╗
+║  🎉 You're Ready! Good Luck with Your Project! 🚀           ║
+╚═══════════════════════════════════════════════════════════════╝
+
+For detailed info, see: SETUP.md, README.md, FIREBASE_SETUP.md
